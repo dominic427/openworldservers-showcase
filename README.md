@@ -118,11 +118,12 @@ With this reverse-engineering completed, I wrote another script to generate a st
 ## Project Demonstration
 <p align="center">
   <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M">
-    <img width="75%" src="https://ytcards.demolab.com/?id=VIDEO_ID" alt="Watch Project Demonstration"/>
+    <img width="75%" src="https://ytcards.demolab.com/?id=-P7YkhS7M1M" alt="Watch Project Demonstration"/>
   </a>
   <br>
   <sub>Click above to watch the narrated demonstration on YouTube.</sub>
 </p>
+
 ## Ongoing Development
 OpenWorldServers is still in active development, alongside
 the development of OpenWorld itself.
