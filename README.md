@@ -122,12 +122,13 @@ With this reverse-engineering completed, I wrote another script to generate a st
     <img width="75%" src="https://img.youtube.com/vi/-P7YkhS7M1M/maxresdefault.jpg" alt="Watch Project Demonstration"/>
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=VIDEO_ID">
-    <strong>▶ Watch the Project Demonstration</strong>
+  <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M">
+    <strong>Watch the Project Video Above, or by clicking Here!</strong>
   </a>
 </p>
 
 ## Ongoing Development
+
 OpenWorldServers is still in active development, alongside
 the development of OpenWorld itself.
 
