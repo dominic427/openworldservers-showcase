@@ -88,9 +88,9 @@ This was a unique problem. I thought about how domain registrars can verify webs
 - Tested the implementation inside a Docker container and successfully retrieved live server information.
 Prior to this, I did try reaching out to the developer of OpenWorld, but after 2 weeks of no response I had to find my own way to get the information I needed.
 
-With this, I wrote another script to generate a string of characters and put it into a silly MOTD from a list of about 10 different phrases, which the server owner would have to then use to verify ownership. Upon testing, this workflow proved very functional.
+With this reverse-engineering completed, I wrote another script to generate a string of characters and put it into a silly MOTD from a list of about 10 different phrases, which the server owner would have to then use to verify ownership. Upon testing, this workflow proved very functional.
 
-## Project Demo/Presnetation
+## Project Demo/Presentation
 - narrated video one minute walkthrough 
 
 ## Ongoing Development
