@@ -80,7 +80,7 @@ flowchart TD
     QUERY <-->|UDP Requests & Responses| S[OpenWorld Game Servers]
 ```
 
-###### mermaid diagram, enhanced creation of this diagram thanks to OpenAI
+###### Architecture diagram created using Mermaid with assistance from ChatGPT, based on my project's existing infrastructure.
 
 #### Next.js
 - This was chosen primarily for its simplicity, and my own familiarity with JS
