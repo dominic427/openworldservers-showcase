@@ -114,7 +114,7 @@ Prior to this, I did try reaching out to the developer of OpenWorld, but after 2
 
 With this reverse-engineering completed, I wrote another script to generate a string of characters and put it into a silly MOTD from a list of about 10 different phrases, which the server owner would have to then use to verify ownership. Upon testing, this workflow proved very functional.
 
-## Project Demo/Presentation
+## Project Demonstration
 - narrated video one minute walkthrough 
 
 ## Ongoing Development
