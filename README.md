@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="#project-overview">Overview</a> ·
-  <a href="#features-functionality">Features</a> ·
+  <a href="#features--functionality">Features</a> ·
   <a href="#technical-architecture">Architecture</a> ·
   <a href="#development-challenges">Challenges</a> ·
   <a href="#project-demonstration">Demonstration</a> ·
@@ -56,7 +56,29 @@ But after some more consideration, i realized a big issue: How would people even
 
 ## Technical Architecture
 
-- make diagram
+```mermaid
+flowchart TD
+    U[Website Visitors] <--> CF[Cloudflare]
+    CF <--> CT[Cloudflare Tunnel]
+
+    subgraph Homelab
+        subgraph Docker Environment
+            APP[Next.js Application]
+            DB[(PostgreSQL)]
+            QUERY[Custom UDP Query Utility]
+
+            APP <--> DB
+            APP <--> QUERY
+        end
+
+        P[Portainer] -. Manages .-> APP
+        P -. Manages .-> DB
+    end
+
+    CT <--> APP
+    APP <--> G[Google OAuth]
+    QUERY <-->|UDP Requests & Responses| S[OpenWorld Game Servers]
+```
 
 #### Next.js
 - This was chosen primarily for its simplicity, and my own familiarity with JS
