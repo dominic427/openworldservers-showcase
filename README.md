@@ -116,12 +116,15 @@ Prior to all of this, I did try reaching out to the developer of OpenWorld, but 
 With this reverse-engineering completed, I wrote another script to generate a string of characters and put it into a silly MOTD from a list of about 10 different phrases, which the server owner would have to then use to verify ownership. Upon testing, this workflow proved very functional.
 
 ## Project Demonstration
+
 <p align="center">
   <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M">
-    <img width="75%" src="https://ytcards.demolab.com/?id=-P7YkhS7M1M" alt="Watch Project Demonstration"/>
+    <img width="75%" src="https://img.youtube.com/vi/-P7YkhS7M1M/maxresdefault.jpg" alt="Watch Project Demonstration"/>
   </a>
   <br>
-  <sub>Click above to watch the narrated demonstration on YouTube.</sub>
+  <a href="https://www.youtube.com/watch?v=VIDEO_ID">
+    <strong>▶ Watch the Project Demonstration</strong>
+  </a>
 </p>
 
 ## Ongoing Development
