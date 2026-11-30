@@ -110,7 +110,8 @@ This was a unique problem. I thought about how domain registrars can verify webs
 - Compared response packets before joining the server, while connected, and after disconnecting. This let me identify the player count as a 16-bit little endian integer at a specific byte offset.
 - Developed a Node.js implementation that replicated the original request, validated the response, and parsed the relevant information.
 - Tested the implementation inside a Docker container and successfully retrieved live server information.
-Prior to this, I did try reaching out to the developer of OpenWorld, but after 2 weeks of no response I had to find my own way to get the information I needed.
+
+Prior to all of this, I did try reaching out to the developer of OpenWorld, but after 2 weeks of no response I had to find my own way to get the information I needed.
 
 With this reverse-engineering completed, I wrote another script to generate a string of characters and put it into a silly MOTD from a list of about 10 different phrases, which the server owner would have to then use to verify ownership. Upon testing, this workflow proved very functional.
 
