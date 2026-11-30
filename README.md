@@ -49,7 +49,7 @@ But after some more consideration, i realized a big issue: How would people even
 - Currently, submitted servers are not listed until reviewed by an Admin for explicit or malicious content. Comments & pages will also be able to be reported for the same potential issues. 
 
 #### Submissions
-- Submissions require a test i made to be successful, which pings the provided server ip at specific ports to grab packets of data, which are deciphered to determine player count. A test of ownership include changing the MOTD of the server to a pre-generated phrase, which will prove ownership of the server when verified via the site.
+- Submissions require a test i made to be successful, which queries the provided server over UDP and parses its response packets to determine the MOTD. A test of ownership include changing the MOTD of the server to a pre-generated phrase, which will prove ownership of the server when verified via the site.
 
 #### Comments & Voting
 - Each server will have a rating, similar to the "karma" feature of Reddit, of a positive or negative value which any member can vote on per page. That, and each page will have a comment section allowing users to comment about the community or server on each listing.
@@ -92,7 +92,7 @@ flowchart TD
 - A no-brainer, allowing me to have a small set of containers to run the site not only makes it very simple to host, but lets the site and its parts live within my portainer ecosystem which makes it easier to interact with my other tools and systems, as well as being easier to manage.
 
 #### Google Oauth
-- I think Google sign in is by far the *easiest* for users, and for me. This is because I don't have to rely on holding user emails and passwords, instead i just interact with ID's supplied by google.
+- I think Google sign in is by far the *easiest* for users, and for me. This is because I don't have to store or manage user passwords myself, instead relying on authentication and unique account identifiers provided by Google.
 
 #### Cloudflare Tunnel
 - Due to this project being something I intended to no only be public, but the top result for a games server directory, I understood It's a much wiser decision to have Cloudflare help prevent bots and attacks rather than relying on my own Nginx manager docker container. Gotta be humble
@@ -123,6 +123,10 @@ the development of OpenWorld itself.
 
 ### Roadmap
 
+- [x] Deploy the public website
+- [x] Reverse-engineer OpenWorld's server query protocol
+- [x] Develop and test a custom UDP query utility
+- [x] Develop and test MOTD-based ownership verification
 - [ ] Change log-in status to be more apparent
 - [ ] Complete server submission and ownership verification
 - [ ] Implement community voting and comments
