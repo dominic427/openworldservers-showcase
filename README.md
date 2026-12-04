@@ -125,6 +125,8 @@ With this reverse-engineering completed, I wrote another script to generate a st
   <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M" target="_blank">
     <strong>Watch the Project Video Above, or by clicking Here!</strong>
   </a>
+  <br>
+  <sub>Ctrl + Click to open in a new tab.</sub>
 </p>
 
 ## Ongoing Development
