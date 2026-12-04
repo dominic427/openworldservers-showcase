@@ -118,11 +118,11 @@ With this reverse-engineering completed, I wrote another script to generate a st
 ## Project Demonstration
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M">
+  <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M" target="_blank">
     <img width="75%" src="https://img.youtube.com/vi/-P7YkhS7M1M/maxresdefault.jpg" alt="Watch Project Demonstration"/>
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M">
+  <a href="https://www.youtube.com/watch?v=-P7YkhS7M1M" target="_blank">
     <strong>Watch the Project Video Above, or by clicking Here!</strong>
   </a>
 </p>
